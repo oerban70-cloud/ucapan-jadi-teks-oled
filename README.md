@@ -4,7 +4,7 @@ Tekan tombol, bicara empat detik, dan kalimatmu muncul sebagai
 teks Bahasa Indonesia di layar OLED. Cocok sebagai alat bantu
 membaca percakapan di rumah.
 
-**Video YouTube (Short):** link menyusul setelah upload
+**Video YouTube (Short):** https://youtube.com/shorts/eE5dER6sOjs
 **Channel:** Sagalana - https://www.youtube.com/@sagalana8347
 
 ![Skema rangkaian](schematic.png)
