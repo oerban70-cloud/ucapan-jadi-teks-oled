@@ -1,7 +1,7 @@
 /*
  * Ucapan Jadi Teks OLED - ESP32 + Mic INMP441 + OLED SSD1306
  *
- * Video YouTube (Short): link menyusul setelah upload
+ * Video YouTube (Short): https://youtube.com/shorts/eE5dER6sOjs
  * Channel: Sagalana - https://www.youtube.com/@sagalana8347
  *
  * PENTING - KEJUJURAN ALAT:
