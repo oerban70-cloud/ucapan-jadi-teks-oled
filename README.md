@@ -5,6 +5,7 @@ teks Bahasa Indonesia di layar OLED. Cocok sebagai alat bantu
 membaca percakapan di rumah.
 
 **Video YouTube (Short):** https://youtube.com/shorts/eE5dER6sOjs
+**Video tutorial lengkap:** https://www.youtube.com/watch?v=ohPfqIZzQd8
 **Channel:** Sagalana - https://www.youtube.com/@sagalana8347
 
 ![Skema rangkaian](schematic.png)
